@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1125" viewBox="0 0 900 1125">
+  <rect width="900" height="1125" fill="#b7d8da"/>
+  <path d="M0 620l220-250 210 210 170-250 300 340v455H0z" fill="#4f716a"/>
+  <rect x="290" y="305" width="320" height="620" rx="150" fill="#eee7dd"/>
+  <circle cx="450" cy="425" r="110" fill="#d4a98c"/>
+  <text x="450" y="1040" text-anchor="middle" font-family="Arial" font-size="44" fill="#24312e">passeio</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1600" viewBox="0 0 900 1600">
+  <rect width="900" height="1600" fill="#332f36"/>
+  <rect x="94" y="220" width="712" height="1160" rx="8" fill="#c95d57"/>
+  <circle cx="450" cy="520" r="134" fill="#f0c6a4"/>
+  <rect x="265" y="680" width="370" height="460" rx="42" fill="#1f2a37"/>
+  <circle cx="722" cy="252" r="68" fill="#f2c66d"/>
+  <text x="450" y="1460" text-anchor="middle" font-family="Arial" font-size="54" fill="#f7eee6">story 3</text>
+</svg>

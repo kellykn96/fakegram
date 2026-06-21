@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1600" viewBox="0 0 900 1600">
+  <rect width="900" height="1600" fill="#9fcbd2"/>
+  <circle cx="720" cy="220" r="110" fill="#f2c66d"/>
+  <path d="M0 780l240-260 160 180 180-220 320 360v760H0z" fill="#59756d"/>
+  <path d="M0 1000c180-70 310-70 450 0s270 70 450 0v600H0z" fill="#e8d1aa"/>
+  <circle cx="450" cy="780" r="120" fill="#d7aa89"/>
+  <rect x="310" y="895" width="280" height="300" rx="40" fill="#ffffff"/>
+  <text x="450" y="1460" text-anchor="middle" font-family="Arial" font-size="54" fill="#2b2724">viagem</text>
+</svg>

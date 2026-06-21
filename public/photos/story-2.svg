@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1600" viewBox="0 0 900 1600">
+  <rect width="900" height="1600" fill="#b8d7d4"/>
+  <rect y="960" width="900" height="640" fill="#33564f"/>
+  <path d="M0 930c160-120 290-126 450-18s286 96 450-28v716H0z" fill="#f2c66d"/>
+  <rect x="250" y="360" width="400" height="680" rx="190" fill="#26302f"/>
+  <circle cx="450" cy="520" r="120" fill="#d8b99b"/>
+  <text x="450" y="1458" text-anchor="middle" font-family="Arial" font-size="54" fill="#f9f2ea">story 2</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1125" viewBox="0 0 900 1125">
+  <rect width="900" height="1125" fill="#d8c2a8"/>
+  <rect x="110" y="160" width="680" height="725" rx="8" fill="#fff6e9"/>
+  <circle cx="450" cy="405" r="120" fill="#d7aa89"/>
+  <rect x="305" y="545" width="290" height="260" rx="38" fill="#445c68"/>
+  <circle cx="655" cy="725" r="72" fill="none" stroke="#7b513b" stroke-width="28"/>
+  <rect x="575" y="685" width="130" height="105" rx="24" fill="#7b513b"/>
+  <text x="450" y="1010" text-anchor="middle" font-family="Arial" font-size="44" fill="#382a22">cafe</text>
+</svg>

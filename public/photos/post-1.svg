@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1125" viewBox="0 0 900 1125">
+  <rect width="900" height="1125" fill="#ede0cf"/>
+  <rect x="100" y="90" width="700" height="945" rx="8" fill="#5e8173"/>
+  <circle cx="450" cy="350" r="150" fill="#d7aa89"/>
+  <path d="M245 930c42-250 112-390 205-390s163 140 205 390" fill="#f7f0e8"/>
+  <text x="450" y="1040" text-anchor="middle" font-family="Arial" font-size="44" fill="#292724">post 1</text>
+</svg>

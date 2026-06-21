@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1600" viewBox="0 0 900 1600">
+  <rect width="900" height="1600" fill="#111315"/>
+  <circle cx="180" cy="210" r="8" fill="#fff5cd"/>
+  <circle cx="690" cy="340" r="12" fill="#fff5cd"/>
+  <circle cx="540" cy="180" r="6" fill="#fff5cd"/>
+  <rect x="150" y="430" width="600" height="860" rx="8" fill="#303948"/>
+  <circle cx="450" cy="650" r="145" fill="#d6ad91"/>
+  <path d="M275 1240c34-240 96-360 175-360s141 120 175 360" fill="#8e4f7c"/>
+  <text x="450" y="1460" text-anchor="middle" font-family="Arial" font-size="54" fill="#f7eee6">noite</text>
+</svg>

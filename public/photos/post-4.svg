@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1125" viewBox="0 0 900 1125">
+  <rect width="900" height="1125" fill="#292b30"/>
+  <rect x="180" y="80" width="540" height="960" rx="8" fill="#f2ece4"/>
+  <rect x="235" y="145" width="430" height="835" rx="8" fill="#151719"/>
+  <circle cx="450" cy="315" r="105" fill="#d8ad8e"/>
+  <path d="M318 890c28-250 72-390 132-390s104 140 132 390" fill="#7da497"/>
+  <text x="450" y="1070" text-anchor="middle" font-family="Arial" font-size="44" fill="#f2ece4">look</text>
+</svg>

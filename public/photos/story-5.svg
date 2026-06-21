@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1600" viewBox="0 0 900 1600">
+  <rect width="900" height="1600" fill="#1b2228"/>
+  <rect x="0" y="930" width="900" height="670" fill="#151719"/>
+  <rect x="100" y="520" width="150" height="700" fill="#53626f"/>
+  <rect x="650" y="430" width="150" height="790" fill="#39434d"/>
+  <rect x="305" y="300" width="290" height="960" rx="8" fill="#c9a15f"/>
+  <circle cx="450" cy="545" r="118" fill="#e0bb9f"/>
+  <text x="450" y="1460" text-anchor="middle" font-family="Arial" font-size="54" fill="#f7eee6">cidade</text>
+</svg>

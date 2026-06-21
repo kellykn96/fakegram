@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1125" viewBox="0 0 900 1125">
+  <rect width="900" height="1125" fill="#e2b36e"/>
+  <circle cx="680" cy="210" r="115" fill="#fff0b7"/>
+  <rect y="675" width="900" height="450" fill="#465f58"/>
+  <circle cx="450" cy="440" r="130" fill="#26302f"/>
+  <rect x="290" y="565" width="320" height="330" rx="45" fill="#c65450"/>
+  <text x="450" y="1040" text-anchor="middle" font-family="Arial" font-size="44" fill="#fff8ec">fim de tarde</text>
+</svg>
